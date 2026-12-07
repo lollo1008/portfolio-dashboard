@@ -1,23 +1,23 @@
 {
   "period": {
     "start": "2026-05-11",
-    "end": "2026-11-30",
-    "years": 0.56
+    "end": "2026-12-07",
+    "years": 0.57
   },
   "performance": {
-    "total_return_pct": -2.24,
-    "annualized_return_pct": -4.0,
-    "annualized_volatility_pct": 12.51,
-    "sharpe_ratio": -0.64,
-    "sortino_ratio": -0.848,
+    "total_return_pct": -1.35,
+    "annualized_return_pct": -2.34,
+    "annualized_volatility_pct": 12.47,
+    "sharpe_ratio": -0.509,
+    "sortino_ratio": -0.673,
     "max_drawdown_pct": -9.94,
     "max_drawdown_date": "2026-11-20"
   },
   "risk": {
-    "VaR_95_historical_daily_pct": -1.147,
-    "VaR_95_parametric_daily_pct": -1.308,
-    "VaR_99_historical_daily_pct": -2.299,
-    "VaR_99_parametric_daily_pct": -1.845
+    "VaR_95_historical_daily_pct": -1.137,
+    "VaR_95_parametric_daily_pct": -1.298,
+    "VaR_99_historical_daily_pct": -2.269,
+    "VaR_99_parametric_daily_pct": -1.833
   },
   "cvar": {
     "CVaR_95_daily_pct": -1.877,
@@ -58,53 +58,53 @@
     "top10_weight_pct": 61.5
   },
   "block_attribution_pct": {
-    "Core Diversificato": 1.611,
-    "Frontiera/Alternativi": 0.405,
+    "Core Diversificato": 1.97,
+    "Tech Growth - Contorno": 1.17,
+    "Frontiera/Alternativi": 0.193,
     "Liquidita": 0.0,
-    "Fixed Income - Govt": -0.032,
-    "Fixed Income - HY": -0.066,
-    "Tech Growth - Contorno": -0.11,
-    "Fixed Income - IG": -0.139,
-    "Commodities & Terre Rare": -1.645,
-    "Tech Growth - Core": -2.265
+    "Fixed Income - HY": -0.083,
+    "Fixed Income - Govt": -0.103,
+    "Fixed Income - IG": -0.215,
+    "Commodities & Terre Rare": -1.577,
+    "Tech Growth - Core": -2.706
   },
   "asset_class_attribution_pct": {
-    "Equity": 0.331,
+    "Equity": 1.69,
     "Liquidita": 0.0,
-    "Fixed Income": -0.238,
-    "Crypto": -0.691,
-    "Commodities": -1.645
+    "Fixed Income": -0.401,
+    "Crypto": -1.064,
+    "Commodities": -1.577
   },
   "top_5_performers": [
     {
       "ticker": "TXG",
       "name": "10x Genomics",
       "block": "Frontiera/Alternativi",
-      "stock_return": 175.76
+      "stock_return": 196.54
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
       "block": "Tech Growth - Contorno",
-      "stock_return": 71.66
+      "stock_return": 118.39
     },
     {
       "ticker": "CRWD",
       "name": "CrowdStrike Holdings",
       "block": "Tech Growth - Contorno",
-      "stock_return": 60.22
+      "stock_return": 97.18
     },
     {
       "ticker": "ILMN",
       "name": "Illumina Inc",
       "block": "Frontiera/Alternativi",
-      "stock_return": 44.37
+      "stock_return": 47.88
     },
     {
-      "ticker": "JNJ",
-      "name": "Johnson & Johnson",
+      "ticker": "ALV.DE",
+      "name": "Allianz SE",
       "block": "Core Diversificato",
-      "stock_return": 26.38
+      "stock_return": 25.77
     }
   ],
   "bottom_5_performers": [
@@ -112,39 +112,39 @@
       "ticker": "REMX",
       "name": "VanEck Rare Earth/Strategic Metals ETF",
       "block": "Commodities & Terre Rare",
-      "stock_return": -58.53
+      "stock_return": -57.29
     },
     {
       "ticker": "VRT",
       "name": "Vertiv Holdings",
       "block": "Tech Growth - Contorno",
-      "stock_return": -51.38
+      "stock_return": -47.89
     },
     {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corp",
-      "block": "Tech Growth - Core",
-      "stock_return": -31.26
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet Inc",
-      "block": "Tech Growth - Core",
-      "stock_return": -29.16
+      "ticker": "BTC-USD",
+      "name": "Bitcoin",
+      "block": "Frontiera/Alternativi",
+      "stock_return": -44.5
     },
     {
       "ticker": "ETH-USD",
       "name": "Ethereum",
       "block": "Frontiera/Alternativi",
-      "stock_return": -28.99
+      "stock_return": -39.63
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "block": "Tech Growth - Core",
+      "stock_return": -36.5
     }
   ],
   "benchmark": {
-    "beta": 0.723,
-    "alpha_annualized_pct": -3.08,
-    "tracking_error_pct": 6.55,
-    "information_ratio": -0.183,
-    "benchmark_annualized_return_pct": -2.8
+    "beta": 0.724,
+    "alpha_annualized_pct": -1.48,
+    "tracking_error_pct": 6.56,
+    "information_ratio": 0.057,
+    "benchmark_annualized_return_pct": -2.72
   },
   "rolling_metrics": [
     {
@@ -386,6 +386,18 @@
       "rolling_vol_pct": 22.19,
       "rolling_sharpe": -2.734,
       "rolling_beta": 0.678
+    },
+    {
+      "date": "2026-11-30",
+      "rolling_vol_pct": 21.87,
+      "rolling_sharpe": -1.797,
+      "rolling_beta": 0.666
+    },
+    {
+      "date": "2026-12-03",
+      "rolling_vol_pct": 21.66,
+      "rolling_sharpe": -1.608,
+      "rolling_beta": 0.667
     }
   ]
 }
